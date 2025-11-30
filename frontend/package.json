@@ -1,0 +1,16 @@
+{
+  "name": "ai-traffic-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone frontend with mock APIs for AI Traffic Management System",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "npx nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
